@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="xyz" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Frontend Mentor | Intro section with dropdown navigation</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="header_nav flex">
+        <!-- Main website logo -->
+        <a href="#" class="main-web-logo">
+          <img
+            src="images/logo.svg"
+            alt="Snap logo"
+            class="main-web-logo_image"
+          />
+        </a>
+
+        <!-- Toggle Button -->
+        <button
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="mobile-toggle-button btn-border-none btn-default"
+          id="toggle-button"
+        >
+          <img src="images/icon-menu.svg" alt="" />
+        </button>
+
+        <!-- Mobile-menu -->
+        <div id="mobile-menu" class="mobile-nav flex">
+          <button
+            aria-label="Close mobile menu"
+            class="close-mobile-menu btn-default btn-border-none"
+          >
+            <img src="images/icon-close-menu.svg" alt="" />
+          </button>
+          <ul class="mobile-nav_list">
+            <li class="mobile-nav_list--item Features">
+              <button
+                aria-label="Features-dropdown"
+                aria-expanded="false"
+                aria-controls="drop-down-1"
+                class="dropdown-button features-dropdown dropdown flex flex-align-ctr btn-border-none btn-default"
+              >
+                <span class="Gray-500 a-hover-color">Features</span>
+                <img
+                  src="images/icon-arrow-down.svg"
+                  alt="Arrow down icon for dropdown menu"
+                  class="UpDown-arrow"
+                />
+              </button>
+              <div
+                id="drop-down-1"
+                class="drop-down-container-mobile DD-container hidden"
+              >
+                <ul class="features-dropdown-list flex">
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-1 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img src="images/icon-todo.svg" alt="Todo list logo" />
+                      <span class="features-dropdown-text">Todo List</span>
+                    </a>
+                  </li>
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-2 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img src="images/icon-calendar.svg" alt="Calendar icon" />
+                      <span class="features-dropdown-text">Calendar</span>
+                    </a>
+                  </li>
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-3 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img
+                        src="images/icon-reminders.svg"
+                        alt="Reminder icon"
+                      />
+                      <span class="features-dropdown-text">Reminders</span>
+                    </a>
+                  </li>
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-4 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img src="images/icon-planning.svg" alt="Clock icon" />
+                      <span class="features-dropdown-text">Planning</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="mobile-nav_list--item company">
+              <button
+                aria-label="company-dropdown"
+                aria-expanded="false"
+                aria-controls="drop-down-2"
+                class="dropdown-button company-dropdown dropdown flex flex-align-ctr btn-border-none btn-default"
+              >
+                <span class="Gray-500 a-hover-color">Company</span>
+                <img
+                  src="images/icon-arrow-down.svg"
+                  alt="Arrow down icon for dropdown menu"
+                  class="UpDown-arrow"
+                />
+              </button>
+              <div
+                id="drop-down-2"
+                class="drop-down-container-mobile DD-container hidden"
+              >
+                <ul class="company-dropdown-list flex">
+                  <li class="company-dropdown-list-items">
+                    <a href="#" class="a-hover-color Gray-500 a-txt-dec"
+                      >History</a
+                    >
+                  </li>
+                  <li class="company-dropdown-list-items">
+                    <a href="#" class="a-hover-color Gray-500 a-txt-dec"
+                      >Our Team</a
+                    >
+                  </li>
+                  <li class="company-dropdown-list-items">
+                    <a href="#" class="a-hover-color Gray-500 a-txt-dec"
+                      >Blog</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="mobile-nav_list--item careers">
+              <a href="#" class="link a-txt-dec Gray-500 a-hover-color"
+                >Careers</a
+              >
+            </li>
+            <li class="mobile-nav_list--item about">
+              <a href="#" class="link a-txt-dec Gray-500 a-hover-color"
+                >About</a
+              >
+            </li>
+          </ul>
+          <div class="mobile-nav_buttons flex">
+            <button
+              class="login a-hover-color btn-border-none btn-default Gray-500"
+              type="button"
+            >
+              Login
+            </button>
+            <button class="register a-hover-color Gray-500" type="button">
+              Register
+            </button>
+          </div>
+        </div>
+
+        <!-- Desktop nav -->
+        <div class="desktop-nav hidden">
+          <ul class="desktop-nav-list">
+            <li class="desktop-nav-list--item Features">
+              <button
+                aria-label="Features-dropdown"
+                aria-expanded="false"
+                aria-controls="Desk-drop-down-1"
+                class="dropdown-button features-dropdown dropdown-Desktop flex flex-align-ctr btn-border-none btn-default"
+              >
+                <span class="Gray-500">Features</span>
+                <img
+                  src="images/icon-arrow-down.svg"
+                  alt="Arrow down icon for dropdown menu"
+                  class="UpDown-arrow"
+                />
+              </button>
+              <div
+                id="Desk-drop-down-1"
+                class="drop-down-container-Desk DD-container desk-dd-1 hidden"
+              >
+                <ul class="features-dropdown-list flex">
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-1 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img src="images/icon-todo.svg" alt="Todo list logo" />
+                      <span class="features-dropdown-text">Todo List</span>
+                    </a>
+                  </li>
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-2 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img src="images/icon-calendar.svg" alt="Calendar icon" />
+                      <span class="features-dropdown-text">Calendar</span>
+                    </a>
+                  </li>
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-3 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img
+                        src="images/icon-reminders.svg"
+                        alt="Reminder icon"
+                      />
+                      <span class="features-dropdown-text">Reminders</span>
+                    </a>
+                  </li>
+                  <li class="features-dropdown-list-items">
+                    <a
+                      href="#"
+                      class="features-dropdown-item-4 feature-link Gray-500 a-txt-dec a-hover-color"
+                    >
+                      <img src="images/icon-planning.svg" alt="Clock icon" />
+                      <span class="features-dropdown-text">Planning</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="desktop-nav-list--item company">
+              <button
+                aria-label="company-dropdown"
+                aria-expanded="false"
+                aria-controls="Desk-drop-down-2"
+                class="dropdown-button company-dropdown dropdown-Desktop flex flex-align-ctr btn-border-none btn-default"
+              >
+                <span class="Gray-500">Company</span>
+                <img
+                  src="images/icon-arrow-down.svg"
+                  alt="Arrow down icon for dropdown menu"
+                  class="UpDown-arrow"
+                />
+              </button>
+              <div
+                id="Desk-drop-down-2"
+                class="drop-down-container-Desk DD-container desk-dd-2 hidden"
+              >
+                <ul class="company-dropdown-list flex">
+                  <li class="company-dropdown-list-items">
+                    <a href="#" class="a-hover-color Gray-500 a-txt-dec"
+                      >History</a
+                    >
+                  </li>
+                  <li class="company-dropdown-list-items">
+                    <a href="#" class="a-hover-color Gray-500 a-txt-dec"
+                      >Our Team</a
+                    >
+                  </li>
+                  <li class="company-dropdown-list-items">
+                    <a href="#" class="a-hover-color Gray-500 a-txt-dec"
+                      >Blog</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="desktop-nav-list--item careers">
+              <a href="#" class="link a-txt-dec Gray-500 a-hover-color"
+                >Careers</a
+              >
+            </li>
+            <li class="desktop-nav-list--item about">
+              <a href="#" class="link a-txt-dec Gray-500 a-hover-color"
+                >About</a
+              >
+            </li>
+          </ul>
+          <div class="desktop-nav_buttons flex">
+            <button
+              class="login a-hover-color btn-border-none btn-default Gray-500"
+              type="button"
+            >
+              Login
+            </button>
+            <button class="register a-hover-color Gray-500" type="button">
+              Register
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="main">
+      <article class="main-content">
+        <picture class="main-content_img-container">
+          <source
+            media="(min-width:46.25em)"
+            srcset="images/image-hero-desktop.png"
+          />
+          <img
+            src="images/image-hero-mobile.png"
+            alt="Hero image with laptop, blaah blaah blaah...."
+            class="main-content_img"
+          />
+        </picture>
+        <div class="main-content_text flex">
+          <h1 class="heading">Make remote work</h1>
+          <p class="para">
+            Get your team in sync, no matter your location. Streamline
+            processes, create team rituals, and watch productivity soar.
+          </p>
+          <button type="button" class="learn-more">
+            <span>Learn more</span>
+          </button>
+        </div>
+        <div class="icon-container">
+          <ul class="icon-list">
+            <li class="icon-list--items">
+              <img src="images/client-databiz.svg" alt="Databiz logo" />
+            </li>
+            <li class="icon-list--items">
+              <img src="images/client-audiophile.svg" alt="Audiophile log" />
+            </li>
+            <li class="icon-list--items">
+              <img src="images/client-meet.svg" alt="Meet logo" />
+            </li>
+            <li class="icon-list--items">
+              <img src="images/client-maker.svg" alt="Maker logo" />
+            </li>
+          </ul>
+        </div>
+      </article>
+    </main>
+    <div class="bg-overlay"></div>
+    <script src="source.js"></script>
+  </body>
+</html>
